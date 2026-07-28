@@ -7,3 +7,5 @@ ollama
 scikit-fuzzy
 scipy
 pymoo
+networkx
+plotly
